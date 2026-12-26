@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Nuhaa Layyina Azzahra — The Birthday Folio</title>
+  <meta
+    name="description"
+    content="Scrapbook interaktif & surat ulang tahun spesial untuk Nuhaa Layyina Azzahra."
+  />
+
+  <!-- Google Fonts: Refined Editorial Serif + Authentic Handwriting + Vintage Typewriter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Reenie+Beanie&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="state-envelope">
+  <!-- Subtle Drifting Monochrome Memory Mosaic Backdrop -->
+  <div id="monoBackdrop" class="mono-backdrop" aria-hidden="true">
+    <div id="monoMosaic" class="mono-mosaic"></div>
+    <div class="mono-veil"></div>
+  </div>
+
+  <!-- Subtle Canvas Layer for Floating Stardust & Celebration Confetti -->
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- Fullscreen Blooming Watercolor Flowers Transition Layer -->
+  <div id="bloomTransition" class="bloom-transition" aria-hidden="true">
+    <div class="bloom-backdrop"></div>
+    <div id="bloomField" class="bloom-field"></div>
+  </div>
+
+  <!-- Subtle Cotton Paper Grain Texture Overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Royal Midnight-Navy Velvet Theatre Curtains framing the stage -->
+  <div class="velvet-curtains" aria-hidden="true">
+    <div class="curtain-pelmet"></div>
+
+    <!-- Left Navy Velvet Curtain -->
+    <div class="curtain-side curtain-left">
+      <svg class="curtain-svg" viewBox="0 0 140 900" preserveAspectRatio="none" fill="none">
+        <defs>
+          <linearGradient id="navyVelvetL" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#050d1c" />
+            <stop offset="16%" stop-color="#142d56" />
+            <stop offset="30%" stop-color="#09162d" />
+            <stop offset="48%" stop-color="#1d3d70" />
+            <stop offset="64%" stop-color="#0b1a34" />
+            <stop offset="82%" stop-color="#183462" />
+            <stop offset="94%" stop-color="#0c1c38" />
+            <stop offset="100%" stop-color="#22457d" />
+          </linearGradient>
+          <linearGradient id="velvetDepthL" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="rgba(4,10,22,0.55)" />
+            <stop offset="28%" stop-color="rgba(255,255,255,0.06)" />
+            <stop offset="52%" stop-color="rgba(4,10,22,0.28)" />
+            <stop offset="82%" stop-color="rgba(255,255,255,0.04)" />
+            <stop offset="100%" stop-color="rgba(3,8,18,0.65)" />
+          </linearGradient>
+          <linearGradient id="goldTrimL" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#a8843f" />
+            <stop offset="45%" stop-color="#e3c685" />
+            <stop offset="100%" stop-color="#9e7a38" />
+          </linearGradient>
+        </defs>
+        <!-- Main sculpted gathered drapery silhouette -->
+        <path d="M0 0 H136 C128 135 112 290 78 410 C104 530 124 720 132 900 H0 Z" fill="url(#navyVelvetL)" />
+        <path d="M0 0 H136 C128 135 112 290 78 410 C104 530 124 720 132 900 H0 Z" fill="url(#velvetDepthL)" />
+        <!-- Soft vertical pleat shadows -->
+        <path d="M28 0 C26 170 22 300 18 410 C24 550 28 730 30 900" stroke="rgba(4,9,18,0.48)" stroke-width="6" />
+        <path d="M62 0 C58 165 48 295 38 410 C50 555 62 730 68 900" stroke="rgba(4,9,18,0.42)" stroke-width="7" />
+        <path d="M98 0 C92 155 78 290 58 410 C76 545 94 725 102 900" stroke="rgba(4,9,18,0.36)" stroke-width="6" />
+        <!-- Inner antique champagne-gold braided edge -->
+        <path d="M135 0 C127 135 111 290 77 410 C103 530 123 720 131 900" stroke="url(#goldTrimL)" stroke-width="2.2" stroke-opacity="0.72" />
+        <!-- Antique gold tie-back cord & tassel -->
+        <path d="M0 392 Q42 422 81 410" stroke="url(#goldTrimL)" stroke-width="4.5" stroke-linecap="round" />
+        <circle cx="79" cy="411" r="6" fill="#d9bb7a" stroke="#7d5d24" stroke-width="1.2" />
+        <path d="M79 417 L73 456 Q79 462 85 456 Z" fill="url(#goldTrimL)" />
+      </svg>
+    </div>
+
+    <!-- Right Navy Velvet Curtain -->
+    <div class="curtain-side curtain-right">
+      <svg class="curtain-svg" viewBox="0 0 140 900" preserveAspectRatio="none" fill="none">
+        <defs>
+          <linearGradient id="navyVelvetR" x1="1" y1="0" x2="0" y2="0">
+            <stop offset="0%" stop-color="#050d1c" />
+            <stop offset="16%" stop-color="#142d56" />
+            <stop offset="30%" stop-color="#09162d" />
+            <stop offset="48%" stop-color="#1d3d70" />
+            <stop offset="64%" stop-color="#0b1a34" />
+            <stop offset="82%" stop-color="#183462" />
+            <stop offset="94%" stop-color="#0c1c38" />
+            <stop offset="100%" stop-color="#22457d" />
+          </linearGradient>
+          <linearGradient id="velvetDepthR" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="rgba(4,10,22,0.55)" />
+            <stop offset="28%" stop-color="rgba(255,255,255,0.06)" />
+            <stop offset="52%" stop-color="rgba(4,10,22,0.28)" />
+            <stop offset="82%" stop-color="rgba(255,255,255,0.04)" />
+            <stop offset="100%" stop-color="rgba(3,8,18,0.65)" />
+          </linearGradient>
+          <linearGradient id="goldTrimR" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#a8843f" />
+            <stop offset="45%" stop-color="#e3c685" />
+            <stop offset="100%" stop-color="#9e7a38" />
+          </linearGradient>
+        </defs>
+        <path d="M140 0 H4 C12 135 28 290 62 410 C36 530 16 720 8 900 H140 Z" fill="url(#navyVelvetR)" />
+        <path d="M140 0 H4 C12 135 28 290 62 410 C36 530 16 720 8 900 H140 Z" fill="url(#velvetDepthR)" />
+        <path d="M112 0 C114 170 118 300 122 410 C116 550 112 730 110 900" stroke="rgba(4,9,18,0.48)" stroke-width="6" />
+        <path d="M78 0 C82 165 92 295 102 410 C90 555 78 730 72 900" stroke="rgba(4,9,18,0.42)" stroke-width="7" />
+        <path d="M42 0 C48 155 62 290 82 410 C64 545 46 725 38 900" stroke="rgba(4,9,18,0.36)" stroke-width="6" />
+        <path d="M5 0 C13 135 29 290 63 410 C37 530 17 720 9 900" stroke="url(#goldTrimR)" stroke-width="2.2" stroke-opacity="0.72" />
+        <path d="M140 392 Q98 422 59 410" stroke="url(#goldTrimR)" stroke-width="4.5" stroke-linecap="round" />
+        <circle cx="61" cy="411" r="6" fill="#d9bb7a" stroke="#7d5d24" stroke-width="1.2" />
+        <path d="M61 417 L55 456 Q61 462 67 456 Z" fill="url(#goldTrimR)" />
+      </svg>
+    </div>
+  </div>
+
+  <!-- Floating Minimal Heirloom Utility Bar (Music + Reopen Letter + Magic Cursor) -->
+  <div class="utility-bar" aria-label="Kontrol halaman">
+    <button id="btnReopenLetter" class="util-pill is-hidden" type="button" title="Baca surat lagi">
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M3 6.5L12 13l9-6.5" />
+        <rect x="3" y="5" width="18" height="14" rx="1.8" />
+      </svg>
+      <span>Surat</span>
+    </button>
+    <button id="btnAudioToggle" class="util-pill" type="button" aria-pressed="false" title="Putar musik latar lembut">
+      <svg class="icon-sound-off" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M9 18V5l12-2v13" />
+        <circle cx="6" cy="18" r="3" />
+        <circle cx="18" cy="16" r="3" />
+      </svg>
+      <span id="audioLabel">Musik</span>
+    </button>
+  </div>
+
+  <!-- ====================================================================== -->
+  <!-- ACT I: INTERACTIVE HARRY POTTER OWL-POST ENVELOPE & PARCHMENT LETTER  -->
+  <!-- ====================================================================== -->
+  <section id="envelopeStage" class="envelope-stage" aria-label="Surat Ulang Tahun">
+    <!-- Subtle celestial brass rings drawn on the midnight desk -->
+    <svg class="desk-ornament" viewBox="0 0 1200 800" fill="none" aria-hidden="true">
+      <circle cx="600" cy="400" r="340" stroke="rgba(216,184,114,0.11)" stroke-width="1" stroke-dasharray="3 8" />
+      <circle cx="600" cy="400" r="265" stroke="rgba(216,184,114,0.08)" stroke-width="1" />
+      <path d="M600 32v40M600 728v40M190 400h45M965 400h45" stroke="rgba(216,184,114,0.16)" stroke-width="1" />
+      <path d="M600 18l5 10 10 5-10 5-5 10-5-10-10-5 10-5z" fill="rgba(216,184,114,0.3)" />
+      <path d="M600 756l4 8 8 4-8 4-4 8-4-8-8-4 8-4z" fill="rgba(216,184,114,0.24)" />
+    </svg>
+
+    <div class="stage-inner">
+      <p class="stage-kicker" id="stageKicker">SPECIAL DELIVERY · OWL POST</p>
+
+      <!-- The Interactive Envelope -->
+      <div id="envelopeWrap" class="envelope-wrap">
+        <div class="envelope-shadow" aria-hidden="true"></div>
+
+        <div id="envelope" class="envelope" role="region" aria-label="Amplop bersegel lilin">
+          <!-- Back body of envelope -->
+          <div class="envelope-back"></div>
+
+          <!-- Parchment letter preview tucked inside -->
+          <div class="envelope-letter-peek" aria-hidden="true">
+            <div class="peek-crest">N</div>
+            <div class="peek-lines">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <!-- Left & Right & Bottom folded paper pockets -->
+          <div class="envelope-pocket-left" aria-hidden="true"></div>
+          <div class="envelope-pocket-right" aria-hidden="true"></div>
+          <div class="envelope-pocket-bottom" aria-hidden="true">
+            <!-- Hand-addressed Recipient Ink -->
+            <div class="envelope-address">
+              <span class="address-to" id="envTo">Miss Nuhaa Layyina Azzahra</span>
+              <span class="address-sub" id="envAddr1">The Keeper of Warmest Smiles,</span>
+              <span class="address-sub" id="envAddr2">Under the Same Blue Sky</span>
+            </div>
+          </div>
+
+          <!-- Top Triangular Flap (rotates open in 3D!) -->
+          <div class="envelope-flap" aria-hidden="true"></div>
+
+          <!-- Vintage Owl Post Postage Stamp & Cancellation Mark (placed cleanly above flap) -->
+          <div class="postage-group" aria-hidden="true">
+            <div class="postmark-ring">
+              <span id="postmarkCity">OWL POST</span>
+              <small id="postmarkNote">BY SPECIAL WING</small>
+            </div>
+            <div class="postage-stamp">
+              <svg viewBox="0 0 48 56" width="44" height="52" fill="none">
+                <rect x="2" y="2" width="44" height="52" stroke="#1B365D" stroke-width="1.2" stroke-dasharray="2 2" />
+                <path d="M24 14c-4.8 0-8 3.2-8 8.2 0 4.5 2.4 9.5 8 13.8 5.6-4.3 8-9.3 8-13.8 0-5-3.2-8.2-8-8.2z" stroke="#1B365D" stroke-width="1.3" fill="rgba(27,54,93,0.08)" />
+                <path d="M18.5 16l-2-3.5 4.2 1.8M29.5 16l2-3.5-4.2 1.8" stroke="#1B365D" stroke-width="1.2" stroke-linecap="round" />
+                <circle cx="21" cy="21" r="1.5" fill="#1B365D" />
+                <circle cx="27" cy="21" r="1.5" fill="#1B365D" />
+                <path d="M24 22.8l-1.4 2.2h2.8L24 22.8z" fill="#B8924A" />
+                <path d="M19 29c2.5 1.6 7.5 1.6 10 0" stroke="#1B365D" stroke-width="1.1" stroke-linecap="round" />
+                <text x="24" y="47" text-anchor="middle" font-size="6.5" fill="#1B365D" letter-spacing="1.5" font-family="serif">NO. 01</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Interactive Embossed Cobalt Wax Seal -->
+          <button
+            id="waxSealBtn"
+            class="wax-seal"
+            type="button"
+            aria-label="Buka segel lilin untuk membaca surat"
+          >
+            <span class="wax-pulse" aria-hidden="true"></span>
+            <span class="wax-body">
+              <span class="wax-ring"></span>
+              <span class="wax-monogram" id="sealMonogram">N</span>
+            </span>
+          </button>
+        </div>
+
+        <p class="seal-hint" id="sealHint">Klik segelnya buat buka surat</p>
+      </div>
+
+      <!-- The Unfolded Parchment Letter Modal/Card -->
+      <article id="letterSheet" class="letter-sheet" aria-hidden="true">
+        <div class="letter-border-frame">
+          <!-- Ornate corner ticks -->
+          <span class="corner-tick tl" aria-hidden="true"></span>
+          <span class="corner-tick tr" aria-hidden="true"></span>
+          <span class="corner-tick bl" aria-hidden="true"></span>
+          <span class="corner-tick br" aria-hidden="true"></span>
+
+          <header class="letter-head">
+            <div class="letter-crest" aria-hidden="true">
+              <svg viewBox="0 0 64 40" width="60" height="38" fill="none">
+                <path d="M6 20h18M40 20h18" stroke="#B8924A" stroke-width="1" />
+                <path d="M32 6l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" stroke="#1B365D" stroke-width="1.2" fill="rgba(184,146,74,0.16)" />
+                <circle cx="32" cy="20" r="2.2" fill="#B8924A" />
+              </svg>
+            </div>
+            <p class="letter-eyebrow" id="letterEyebrow">OWL POST · PERSONAL DISPATCH</p>
+            <h1 class="letter-salutation" id="letterSalutation">Untuk Nuhaa Layyina Azzahra,</h1>
+          </header>
+
+          <div class="letter-body" id="letterTypedContainer" aria-live="polite">
+            <!-- Typed paragraphs injected by script.js -->
+          </div>
+
+          <footer class="letter-foot" id="letterFoot">
+            <p class="letter-closing" id="letterClosing">Dengan seluruh rasa sayang,</p>
+            <p class="letter-signature" id="letterSignature">Dari seseorang yang selalu merayakanmu</p>
+          </footer>
+
+          <div class="letter-actions">
+            <button id="btnSkipTyping" class="btn-ghost-ink" type="button">
+              Langsung tampilkan
+            </button>
+            <button id="btnEnterScrapbook" class="btn-royal-seal" type="button">
+              <span>Lanjut ke scrapbook</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ====================================================================== -->
+  <!-- ACT II–IV: THE HEIRLOOM BLUE SCRAPBOOK FOLIO                           -->
+  <!-- ====================================================================== -->
+  <main id="scrapbookMain" class="scrapbook-main" aria-hidden="true">
+    <!-- ================================================================== -->
+    <!-- SPREAD 1: HERO SCRAPBOOK COVER WITH LIVING FLOATING POLAROIDS      -->
+    <!-- ================================================================== -->
+    <header id="heroSpread" class="spread hero-spread">
+      <div class="spread-container hero-grid">
+        <div class="hero-editorial">
+          <div class="folio-tag">
+            <span class="tag-line"></span>
+            <span id="heroEyebrow">THE BIRTHDAY FOLIO · A BLUE KEEPSAKE</span>
+          </div>
+
+          <h1 class="lumos-title hero-title" id="heroTitle">Nuhaa Layyina Azzahra</h1>
+
+          <div class="hero-typewriter-box" aria-live="polite">
+            <span class="type-prefix" aria-hidden="true">✦</span>
+            <span id="heroTypewriter" class="hero-typewriter"></span>
+            <span class="quill-caret" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-lead" id="heroLead"></p>
+
+          <div class="hero-cta-row">
+            <a href="#gallerySpread" class="btn-royal-seal">
+              <span>Lihat Polaroid</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 5v14M6 13l6 6 6-6" />
+              </svg>
+            </a>
+            <button id="btnInstantSnapshot" class="btn-brass-outline" type="button">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="6" width="18" height="14" rx="2" />
+                <circle cx="12" cy="13" r="3.5" />
+                <path d="M8 6l1.4-2h5.2L16 6" />
+              </svg>
+              <span>Acak 1 Foto</span>
+            </button>
+          </div>
+
+          <!-- Vintage Blue Ink Margin Stamp -->
+          <div class="hero-stamp-row" aria-hidden="true">
+            <span class="ink-stamp">27 Dec 2026</span>
+            <span class="ink-divider">·</span>
+            <span class="ink-stamp">Special Day</span>
+          </div>
+        </div>
+
+        <!-- Living Interactive Featured Polaroid Stack -->
+        <div class="hero-collage" id="heroCollage" aria-label="Kolase foto unggulan interaktif">
+          <!-- Populated dynamically with the 4 featured polaroids (floating, tiltable, clickable) -->
+        </div>
+      </div>
+
+      <!-- Instant Developing Polaroid Tray (appears when clicking "Cetak 1 Polaroid Acak") -->
+      <div id="instantModal" class="instant-modal" aria-hidden="true" role="dialog" aria-label="Polaroid instan sedang diproses">
+        <div class="instant-backdrop" id="instantBackdrop"></div>
+        <div class="instant-card">
+          <div class="instant-slot-bar" aria-hidden="true">
+            <span>SX-70 INSTANT DEVELOPING...</span>
+            <span class="slot-led"></span>
+          </div>
+          <div class="polaroid-shell developing" id="instantPolaroid">
+            <div class="polaroid-photo-wrap">
+              <img id="instantImg" src="" alt="Kenangan acak" />
+              <div class="develop-veil" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="instant-controls">
+            <button id="btnAnotherInstant" class="btn-royal-seal" type="button">Cetak Lagi</button>
+            <button id="btnCloseInstant" class="btn-ghost-ink" type="button">Tutup</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Ornamental Blue Botanical Divider -->
+    <div class="ornament-divider" aria-hidden="true">
+      <svg viewBox="0 0 360 32" width="320" height="28" fill="none">
+        <path d="M10 16h125M225 16h125" stroke="#B8924A" stroke-opacity="0.55" stroke-width="1" />
+        <path d="M180 4l3.5 8.5L192 16l-8.5 3.5L180 28l-3.5-8.5L168 16l8.5-3.5z" stroke="#1B365D" stroke-width="1.1" fill="rgba(59,98,145,0.14)" />
+        <circle cx="152" cy="16" r="2" fill="#B8924A" />
+        <circle cx="208" cy="16" r="2" fill="#B8924A" />
+      </svg>
+    </div>
+
+    <!-- ================================================================== -->
+    <!-- SPREAD 2: INTERACTIVE SCRAPBOOK POLAROID GALLERY                   -->
+    <!-- ================================================================== -->
+    <section id="gallerySpread" class="spread gallery-spread" aria-label="Galeri Polaroid Scrapbook">
+      <div class="spread-container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">Rekap setahun inii</p>
+          <h2 class="lumos-title section-title">Foto-foto favorit akuu</h2>
+          <p class="section-sub">
+            Klik fotonya buat dibalik — ada catatan kecil di belakangnya.
+          </p>
+        </header>
+
+        <!-- Scrapbook Polaroid Masonry / Board -->
+        <div id="polaroidBoard" class="polaroid-board">
+          <!-- Interactive flippable polaroids rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Ornamental Divider -->
+    <div class="ornament-divider" aria-hidden="true">
+      <svg viewBox="0 0 360 32" width="320" height="28" fill="none">
+        <path d="M10 16h125M225 16h125" stroke="#B8924A" stroke-opacity="0.55" stroke-width="1" />
+        <path d="M180 4l3.5 8.5L192 16l-8.5 3.5L180 28l-3.5-8.5L168 16l8.5-3.5z" stroke="#1B365D" stroke-width="1.1" fill="rgba(59,98,145,0.14)" />
+        <circle cx="152" cy="16" r="2" fill="#B8924A" />
+        <circle cx="208" cy="16" r="2" fill="#B8924A" />
+      </svg>
+    </div>
+
+    <!-- ================================================================== -->
+    <!-- SPREAD 2.5: INTERACTIVE SPOTIFY PLAYLIST ("NUNAA")                 -->
+    <!-- ================================================================== -->
+    <section id="playlistSpread" class="spread playlist-spread" aria-label="Playlist Spotify untuk Nunaa">
+      <div class="spread-container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow" id="playlistEyebrow">SOUNDTRACK</p>
+          <h2 class="lumos-title section-title" id="playlistTitle">Playlist untuk Nunaa</h2>
+          <p class="section-sub" id="playlistSubtitle">Putar lagunya sambil lanjut scroll ke bawah.</p>
+        </header>
+
+        <div class="playlist-stage-card reveal">
+          <span class="corner-tick tl" aria-hidden="true"></span>
+          <span class="corner-tick tr" aria-hidden="true"></span>
+          <span class="corner-tick bl" aria-hidden="true"></span>
+          <span class="corner-tick br" aria-hidden="true"></span>
+
+          <div class="playlist-grid">
+            <!-- Left: Spinning Vinyl Record & Sleeve -->
+            <div class="vinyl-showcase">
+              <div class="vinyl-assembly" aria-hidden="true">
+                <div class="vinyl-disc">
+                  <div class="vinyl-grooves"></div>
+                  <div class="vinyl-label">
+                    <span>N</span>
+                  </div>
+                </div>
+                <div class="vinyl-sleeve">
+                  <img id="playlistCover" src="assets/photos/photo-24.jpg" alt="Sampul playlist Nunaa" />
+                  <span class="sleeve-badge">SIDE A · NUNAA</span>
+                </div>
+              </div>
+
+              <p class="playlist-hand-note" id="playlistNote">Lagu-lagu yang selalu bikin keinget kamu.</p>
+
+              <a
+                id="playlistExternalLink"
+                class="btn-brass-outline playlist-open-btn"
+                href="https://open.spotify.com/playlist/0TWr9FWCRPWeUZ6S5J5DZ5"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm4.59 14.42a.62.62 0 0 1-.86.21c-2.35-1.44-5.31-1.76-8.8-.96a.62.62 0 0 1-.28-1.22c3.82-.87 7.1-.5 9.73 1.11a.62.62 0 0 1 .21.86zm1.22-2.72a.78.78 0 0 1-1.07.26c-2.69-1.65-6.79-2.13-9.97-1.17a.78.78 0 1 1-.45-1.49c3.63-1.1 8.15-.57 11.23 1.33a.78.78 0 0 1 .26 1.07zm.1-2.83C14.69 8.95 9.37 8.77 6.29 9.7a.94.94 0 0 1-.54-1.8c3.53-1.07 9.4-.86 13.11 1.34a.94.94 0 0 1-.95 1.63z" />
+                </svg>
+                <span>Buka di Spotify ↗</span>
+              </a>
+            </div>
+
+            <!-- Right: Playable Spotify Dark Embed -->
+            <div class="spotify-embed-shell">
+              <iframe
+                id="spotifyEmbedFrame"
+                title="Spotify Playlist Nunaa"
+                src="https://open.spotify.com/embed/playlist/0TWr9FWCRPWeUZ6S5J5DZ5?utm_source=generator&theme=0"
+                width="100%"
+                height="380"
+                frameborder="0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ornamental Divider -->
+    <div class="ornament-divider" aria-hidden="true">
+      <svg viewBox="0 0 360 32" width="320" height="28" fill="none">
+        <path d="M10 16h125M225 16h125" stroke="#B8924A" stroke-opacity="0.55" stroke-width="1" />
+        <path d="M180 4l3.5 8.5L192 16l-8.5 3.5L180 28l-3.5-8.5L168 16l8.5-3.5z" stroke="#1B365D" stroke-width="1.1" fill="rgba(59,98,145,0.14)" />
+        <circle cx="152" cy="16" r="2" fill="#B8924A" />
+        <circle cx="208" cy="16" r="2" fill="#B8924A" />
+      </svg>
+    </div>
+
+    <!-- ================================================================== -->
+    <!-- SPREAD 3: INTERACTIVE CHEESECAKE & BLACK CAT WISH CORNER           -->
+    <!-- ================================================================== -->
+    <section id="cakeSpread" class="spread cake-spread" aria-label="Kue Ulang Tahun Cheesecake dan Kucing Hitam">
+      <div class="spread-container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow" id="cakeEyebrow">FOLIO AKHIR · MAKE A WISH</p>
+          <h2 class="lumos-title section-title" id="cakeTitle">Cheesecake &amp; Kucing Hitam untuk Nuhaa</h2>
+          <p class="section-sub" id="cakeSubtitle"></p>
+        </header>
+
+        <div class="cake-stage-card reveal">
+          <!-- Subtle brass corner frame -->
+          <span class="corner-tick tl" aria-hidden="true"></span>
+          <span class="corner-tick tr" aria-hidden="true"></span>
+          <span class="corner-tick bl" aria-hidden="true"></span>
+          <span class="corner-tick br" aria-hidden="true"></span>
+
+          <div class="celebration-duo">
+            <!-- LEFT: Cheesecake & Fluffy Black Cat -->
+            <div class="cake-column">
+              <div class="cake-scene" id="cakeScene">
+                <!-- Soft candlelight ambient warm glow over the cake -->
+                <div class="candlelight-glow" id="candlelightGlow" aria-hidden="true"></div>
+
+                <!-- Interactive Cat Speech Bubble -->
+                <div class="cat-bubble" id="catBubble" role="status" aria-live="polite">
+                  <span id="catBubbleText">Meow~ Selamat ulang tahun, Nuhaa!</span>
+                </div>
+
+                <!-- Custom Fine-Art Watercolor Cheesecake + Fluffy Black Cat Illustration -->
+                <div class="cake-artwork-wrap">
+                  <img
+                    src="assets/cheesecake-cat.png"
+                    alt="Ilustrasi cat air cheesecake Basque di atas piring porselen biru dengan kucing hitam berbulu lebat berpita biru"
+                    class="cake-artwork"
+                    draggable="false"
+                  />
+
+                  <!-- Interactive hotspot over the black cat so Nuhaa can pet it -->
+                  <button
+                    id="catHotspot"
+                    class="cat-hotspot"
+                    type="button"
+                    aria-label="Elus kucing hitam"
+                    title="Elus kucingnya"
+                  >
+                    <span class="cat-pet-hint">Elus aku ✦</span>
+                  </button>
+
+                  <!-- Floating purr sparkles container -->
+                  <div id="catSparkles" class="cat-sparkles" aria-hidden="true"></div>
+
+                  <!-- 3 Interactive Animated Beeswax Birthday Candles positioned right atop the cheesecake -->
+                  <div class="candles-layer" aria-label="Lilin ulang tahun interaktif">
+                    <button class="candle-unit" data-candle="0" type="button" aria-label="Tiup lilin pertama">
+                      <span class="candle-smoke" aria-hidden="true"></span>
+                      <span class="candle-flame" aria-hidden="true">
+                        <span class="flame-outer"></span>
+                        <span class="flame-inner"></span>
+                      </span>
+                      <span class="candle-wick" aria-hidden="true"></span>
+                      <span class="candle-body candle-blue" aria-hidden="true"></span>
+                    </button>
+
+                    <button class="candle-unit candle-tall" data-candle="1" type="button" aria-label="Tiup lilin kedua">
+                      <span class="candle-smoke" aria-hidden="true"></span>
+                      <span class="candle-flame" aria-hidden="true">
+                        <span class="flame-outer"></span>
+                        <span class="flame-inner"></span>
+                      </span>
+                      <span class="candle-wick" aria-hidden="true"></span>
+                      <span class="candle-body candle-gold" aria-hidden="true"></span>
+                    </button>
+
+                    <button class="candle-unit" data-candle="2" type="button" aria-label="Tiup lilin ketiga">
+                      <span class="candle-smoke" aria-hidden="true"></span>
+                      <span class="candle-flame" aria-hidden="true">
+                        <span class="flame-outer"></span>
+                        <span class="flame-inner"></span>
+                      </span>
+                      <span class="candle-wick" aria-hidden="true"></span>
+                      <span class="candle-body candle-cream" aria-hidden="true"></span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Candle Controls -->
+              <div class="cake-controls">
+                <div class="cake-status-pill" id="candleStatus">
+                  <span class="status-dot"></span>
+                  <span id="candleStatusText">tiupp lilinnyaa bisa pake mic</span>
+                </div>
+
+                <div class="cake-buttons">
+                  <button id="btnBlowAll" class="btn-royal-seal" type="button">
+                    <span>Tiup Semua</span>
+                  </button>
+                  <button id="btnMicBlow" class="btn-brass-outline" type="button">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7">
+                      <rect x="9" y="3" width="6" height="11" rx="3" />
+                      <path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6" />
+                    </svg>
+                    <span id="micBtnLabel">Tiup Pakai Mic</span>
+                  </button>
+                  <button id="btnRelight" class="btn-ghost-ink is-hidden" type="button">
+                    Nyalain Lagi
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT: Interactive Virtual Rose Bouquet -->
+            <aside class="bouquet-column" aria-label="Buket bunga mawar virtual">
+              <button
+                id="bouquetBtn"
+                class="bouquet-stage"
+                type="button"
+                aria-label="Klik buket bunga mawar"
+                title="Klik bunganya"
+              >
+                <div id="bouquetPetals" class="bouquet-petals" aria-hidden="true"></div>
+                <img
+                  src="assets/rose-bouquet.png"
+                  alt="Ilustrasi cat air buket bunga mawar merah dan krem dengan bunga biru dan pita biru"
+                  class="bouquet-artwork"
+                  draggable="false"
+                />
+              </button>
+
+              <div class="bouquet-tag-card" id="bouquetTagCard" role="status" aria-live="polite">
+                <span class="bouquet-tag-eyebrow" id="bouquetTitle">Buket Mawar buat Kamu</span>
+                <p class="bouquet-tag-note" id="bouquetNoteText">Mawar virtual dulu ya, yang aslinya menyusul.</p>
+                <span class="bouquet-hint">Klik bunganya ✦</span>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Hidden Wish Unfold Reveal (appears after all candles are blown out) -->
+          <div id="wishReveal" class="wish-reveal" aria-hidden="true">
+            <h3 class="lumos-title wish-reveal-title" id="wishRevealTitle"></h3>
+            <p class="wish-reveal-body" id="wishRevealBody"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SPREAD 4: FOUR SECRET LINEN POCKET NOTES                           -->
+    <!-- ================================================================== -->
+    <section id="pocketsSpread" class="spread pockets-spread" aria-label="Catatan Saku Scrapbook">
+      <div class="spread-container">
+        <header class="section-header reveal">
+          <p class="section-eyebrow">Kartu Surat kecil</p>
+          <h2 class="lumos-title section-title">Kartu untuk bebi</h2>
+          <p class="section-sub">Klik kartunyaaa.</p>
+        </header>
+
+        <div id="pocketsGrid" class="pockets-grid">
+          <!-- Populated dynamically from content.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Heirloom Colophon Footer -->
+    <footer class="folio-footer">
+      <div class="footer-crest" aria-hidden="true">✦</div>
+      <p class="lumos-title footer-name" id="footerName">Nuhaa Layyina Azzahra</p>
+      <p class="footer-note">aku bikin khusus buat ulang tahun bebi.</p>
+      <button id="btnBackToEnvelope" class="btn-ghost-ink" type="button">
+        Buka surat lagi
+      </button>
+    </footer>
+  </main>
+
+  <!-- ====================================================================== -->
+  <!-- FULLSCREEN HEIRLOOM PHOTO LIGHTBOX                                     -->
+  <!-- ====================================================================== -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Tampilan foto penuh">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <button id="lightboxClose" class="lightbox-btn lightbox-close" type="button" aria-label="Tutup">&times;</button>
+    <button id="lightboxPrev" class="lightbox-btn lightbox-prev" type="button" aria-label="Foto sebelumnya">&#8249;</button>
+    <button id="lightboxNext" class="lightbox-btn lightbox-next" type="button" aria-label="Foto selanjutnya">&#8250;</button>
+
+    <figure class="lightbox-frame">
+      <div class="lightbox-polaroid">
+        <img id="lightboxImg" src="" alt="Foto kenangan" />
+      </div>
+    </figure>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
